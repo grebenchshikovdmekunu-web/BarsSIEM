@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&family=Orbitron:wght@500;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep: #050b18;
+  --bg-surface: #0a1628;
+  --bg-glass: rgba(10, 22, 40, 0.7);
+  --accent-blue: #00d4ff;
+  --accent-cyan: #00ffcc;
+  --accent-red: #ff2d55;
+  --accent-orange: #ff9f0a;
+  --accent-green: #30d158;
+  --text-primary: #e8f4fd;
+  --text-secondary: #7a9bbf;
+  --border-glass: rgba(0, 212, 255, 0.15);
+}
+
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-glass);
+  border-radius: 4px;
+}
+.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+  background: var(--accent-blue);
+}
